@@ -1,10 +1,25 @@
 <img src="assets/banner.svg" alt="Jesús Antonio González, Founder & Builder" width="100%">
 
-# I build products and ship them.
+# I build software you can check, not just trust.
 
-From online businesses to market analytics and AI tools, I turn real problems into products people can use.
+AI agents act and AI models write, and both can be wrong without anyone noticing.
+My products leave a record that anyone can check for themselves, without asking me.
+
+```console
+$ ganimedes verify
+audit log OK: 2 entries, chain intact and signatures valid
+
+# someone edits one logged call to cover a track: "hello" → "oops"
+
+$ ganimedes verify
+audit log TAMPERED: entry 2: content was modified (hash mismatch: stored 13f1ca9f8be6…, recomputed bbfd6ef358d3…)
+```
+
+<sub>That's [Ganimedes](https://github.com/Jegoba90/Ganimedes-Project), a security gateway for AI agents on MCP, written in Go with no third-party dependencies; `verify` runs offline, with no server. The same idea runs through [CryptoCapi](https://cryptocapi.com), where every reading carries a seal you can recompute and a daily receipt anchored in Bitcoin, and [Anti-Hallucination](https://github.com/Jegoba90/anti-hallucination), where every report carries a receipt anyone can replay.</sub>
 
 ## Products
+
+From online businesses to market analytics and AI tools, I turn real problems into products people can use.
 
 | Product | What it does | Built with |
 |:--|:--|:--|
