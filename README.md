@@ -3,19 +3,19 @@
 # I build software you can check, not just trust.
 
 AI agents act and AI models write, and both can be wrong without anyone noticing.
-My products leave a record that anyone can check for themselves, without asking me.
+My AI products leave a record that anyone can check for themselves, without asking me.
 
 ```console
 $ ganimedes verify
 audit log OK: 2 entries, chain intact and signatures valid
 
-# someone edits one logged call to cover a track: "hello" → "oops"
+# someone edits one logged call to cover their tracks: "hello" → "oops"
 
 $ ganimedes verify
 audit log TAMPERED: entry 2: content was modified (hash mismatch: stored 13f1ca9f8be6…, recomputed bbfd6ef358d3…)
 ```
 
-<sub>That's [Ganimedes](https://github.com/Jegoba90/Ganimedes-Project), a security gateway for AI agents on MCP, written in Go with no third-party dependencies; `verify` runs offline, with no server. The same idea runs through [CryptoCapi](https://cryptocapi.com), where every reading carries a seal you can recompute and a daily receipt anchored in Bitcoin, and [Anti-Hallucination](https://github.com/Jegoba90/anti-hallucination), where every report carries a receipt anyone can replay.</sub>
+<sub>That's [Ganimedes](https://github.com/Jegoba90/Ganimedes-Project), a security gateway for AI agents on MCP, written in Go with no third-party dependencies; `verify` runs offline, with no server. [CryptoCapi](https://cryptocapi.com) works the same way: every PRO insight carries a seal you can recompute, and each day's receipts are anchored in Bitcoin ([how to check it](https://cryptocapi.com/recetas/historial-anclado), in Spanish). So does [Anti-Hallucination](https://github.com/Jegoba90/anti-hallucination): every report carries a receipt anyone can replay.</sub>
 
 ## Products
 
